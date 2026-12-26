@@ -383,14 +383,13 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                     <div className="col-span-2 sm:col-span-1 rounded-2xl bg-gradient-to-br from-[#065f46] via-[#047857] to-[#059669] p-3.5 text-white shadow-md">
                       <div className="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-emerald-100/90">
-                        <span>Saldo Líquido</span>
+                        <span>Dinheiro nas contas hoje</span>
                       </div>
                       <div className="mt-1.5 text-lg sm:text-xl font-extrabold tabular-nums">
-                        R$ 3.640,00
+                        R$ 6.420,00
                       </div>
                       <div className="mt-1 flex items-center gap-1 text-xs text-emerald-100">
-                        <span className="rounded bg-white/20 px-1 py-0.2 font-bold">▲ 12%</span>
-                        <span>vs. mês ant.</span>
+                        <span>Termina o mês com R$ 7.040</span>
                       </div>
                     </div>
 
@@ -568,7 +567,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                   Visão clara do que já entrou, do que falta pagar e de quanto vai sobrar
                 </h2>
                 <p className="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
-                  Abra o aplicativo e entenda em segundos a saúde do seu mês. Compare o saldo realizado com o previsto e receba alertas visuais das contas próximas do vencimento.
+                  Abra o aplicativo e entenda em segundos a saúde do seu mês. Veja o dinheiro nas contas hoje, o que já aconteceu, o que ainda falta receber ou pagar e quanto sobra no fim do mês.
                 </p>
                 <ul className="mt-6 space-y-3">
                   <li className="flex items-start gap-2.5 text-sm sm:text-base text-slate-700 dark:text-slate-200">
@@ -597,21 +596,24 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                   </span>
                 </div>
                 <div className="p-4 sm:p-5 bg-slate-50 dark:bg-[#09090b] space-y-3.5">
-                  <div className="rounded-2xl bg-gradient-to-br from-[#065f46] via-[#047857] to-[#059669] p-4 text-white">
+                  <div className="rounded-2xl bg-gradient-to-br from-[#064e3b] via-[#065f46] to-[#047857] p-4 text-white">
                     <div className="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-emerald-100">
-                      <span>Saldo Líquido Projetado</span>
-                      <span className="rounded-full bg-white/15 px-2.5 py-0.5 text-xs">Taxa de poupança: 37%</span>
+                      <span>Dinheiro nas contas hoje</span>
+                      <span className="rounded-full bg-white/15 px-2.5 py-0.5 text-xs">Você guardou 37%</span>
                     </div>
                     <div className="mt-1.5 text-2xl sm:text-3xl font-extrabold tabular-nums">
-                      R$ 3.640,00
+                      R$ 6.420,00
+                    </div>
+                    <div className="mt-1.5 text-xs text-emerald-100 font-medium">
+                      Se tudo for recebido e pago, termina o mês com <strong className="text-white">R$ 7.040,00</strong>
                     </div>
                     <div className="mt-3 pt-3 border-t border-white/15 grid grid-cols-2 gap-3 text-xs">
                       <div>
-                        <span className="text-emerald-100/80 block">Saldo Realizado Hoje</span>
-                        <span className="font-bold tabular-nums text-sm">R$ 3.020,00</span>
+                        <span className="text-emerald-100/85 block">Ainda vou receber</span>
+                        <span className="font-bold tabular-nums text-sm text-[#86efac]">R$ 1.300,00</span>
                       </div>
                       <div>
-                        <span className="text-emerald-100/80 block">Contas a Pagar no Mês</span>
+                        <span className="text-emerald-100/85 block">Ainda vou pagar</span>
                         <span className="font-bold tabular-nums text-sm">R$ 680,00</span>
                       </div>
                     </div>
@@ -913,7 +915,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                       <span className="text-xs text-slate-500 dark:text-slate-400">Aportes acumulados</span>
                     </div>
                     <div className="rounded-xl border border-slate-200/80 dark:border-white/[0.08] bg-white dark:bg-[#141418] p-3">
-                      <span className="text-slate-500 dark:text-slate-400 block">Saldo Livre em Contas</span>
+                      <span className="text-slate-500 dark:text-slate-400 block">Dinheiro nas contas hoje</span>
                       <span className="mt-1 font-mono font-bold text-sm text-slate-900 dark:text-white block">R$ 6.420,00</span>
                       <span className="text-xs text-slate-500 dark:text-slate-400">2 contas manuais ativas</span>
                     </div>

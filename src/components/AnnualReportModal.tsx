@@ -264,7 +264,7 @@ export const AnnualReportModal: React.FC<AnnualReportModalProps> = ({
                   <th className="px-4 py-2.5">Mês</th>
                   <th className="px-4 py-2.5 text-right">Receitas</th>
                   <th className="px-4 py-2.5 text-right">Despesas</th>
-                  <th className="px-4 py-2.5 text-right">Saldo Líquido</th>
+                  <th className="px-4 py-2.5 text-right">Resultado do mês</th>
                   <th className="px-4 py-2.5 text-right">Taxa Poupança</th>
                 </tr>
               </thead>

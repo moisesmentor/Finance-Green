@@ -6,6 +6,7 @@ interface AnimatedCounterProps {
   duration?: number;
   className?: string;
   isCurrency?: boolean;
+  hideValues?: boolean;
 }
 
 export const AnimatedCounter: React.FC<AnimatedCounterProps> = ({
@@ -13,6 +14,7 @@ export const AnimatedCounter: React.FC<AnimatedCounterProps> = ({
   duration = 750,
   className = '',
   isCurrency = true,
+  hideValues = false,
 }) => {
   const [displayValue, setDisplayValue] = useState<number>(0);
   const prevValueRef = useRef<number>(0);
@@ -56,6 +58,14 @@ export const AnimatedCounter: React.FC<AnimatedCounterProps> = ({
       }
     };
   }, [value, duration]);
+
+  if (hideValues) {
+    return (
+      <span className={className}>
+        {isCurrency ? 'R$ •••••' : '••••'}
+      </span>
+    );
+  }
 
   return (
     <span className={className}>

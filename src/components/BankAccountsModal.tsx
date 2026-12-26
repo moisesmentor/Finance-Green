@@ -546,7 +546,7 @@ export const BankAccountsModal: React.FC<BankAccountsModalProps> = ({
                 <div className="flex items-center justify-between mb-2">
                   <span className="text-xs font-bold uppercase tracking-wider text-emerald-400 flex items-center gap-1.5">
                     <Wallet className="w-4 h-4" />
-                    Total Guardado em Contas
+                    Dinheiro nas contas hoje
                   </span>
                   <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-white/10 text-white">
                     {activeAccounts.length} {activeAccounts.length === 1 ? 'conta ativa' : 'contas ativas'}

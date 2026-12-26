@@ -78,7 +78,7 @@ export const FEATURE_MIN_PLAN: Record<
   monthly_dashboard: {
     minPlan: 'free',
     label: 'Dashboard Mensal',
-    description: 'Resumo de receitas, despesas, saldo líquido e gráficos do mês',
+    description: 'Resumo de receitas, despesas, resultado do mês e gráficos',
   },
   statement_and_filters: {
     minPlan: 'free',

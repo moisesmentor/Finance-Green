@@ -452,7 +452,7 @@ export const TransactionModal: React.FC<TransactionModalProps> = ({
                       : 'text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white'
                   }`}
                 >
-                  {type === 'expense' ? 'Já Pago' : 'Recebido'}
+                  {type === 'expense' ? 'Já paguei' : 'Já recebi'}
                 </button>
                 <button
                   type="button"
@@ -464,7 +464,7 @@ export const TransactionModal: React.FC<TransactionModalProps> = ({
                       : 'text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white'
                   }`}
                 >
-                  {type === 'expense' ? 'Pendente (A pagar)' : 'A receber'}
+                  {type === 'expense' ? 'Ainda vou pagar' : 'Ainda vou receber'}
                 </button>
               </div>
             </div>
