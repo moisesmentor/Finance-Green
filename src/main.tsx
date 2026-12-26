@@ -3,6 +3,33 @@ import { createRoot } from 'react-dom/client';
 import App from './App.tsx';
 import './index.css';
 
+// Bloqueia zoom por pinça em dispositivos móveis touch (especialmente iOS Safari,
+// que ignora user-scalable=no), mantendo rolagem com 1 dedo e desktop 100% intactos.
+if (typeof window !== 'undefined' && typeof document !== 'undefined') {
+  const isTouchDevice =
+    window.matchMedia?.('(pointer: coarse)').matches || 'ontouchstart' in window;
+
+  if (isTouchDevice) {
+    const preventPinchZoom = (e: Event) => {
+      e.preventDefault();
+    };
+
+    document.addEventListener('gesturestart', preventPinchZoom, { passive: false });
+    document.addEventListener('gesturechange', preventPinchZoom, { passive: false });
+    document.addEventListener('gestureend', preventPinchZoom, { passive: false });
+
+    document.addEventListener(
+      'touchmove',
+      (e: TouchEvent) => {
+        if (e.touches && e.touches.length > 1) {
+          e.preventDefault();
+        }
+      },
+      { passive: false }
+    );
+  }
+}
+
 interface ErrorBoundaryProps {
   children: ReactNode;
 }
