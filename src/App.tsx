@@ -112,6 +112,7 @@ import { LandingPage } from './components/LandingPage';
 import { LegalPages, LegalPageType } from './components/LegalPages';
 import { CheckoutSummaryModal } from './components/CheckoutSummaryModal';
 import { SubscriptionModal } from './components/SubscriptionModal';
+import { WhatsAppModal } from './components/WhatsAppModal';
 import { usePWA } from './utils/usePWA';
 import { clearPwaCachesOnLogout } from './utils/pwa';
 import { IOSInstallGuideModal } from './components/IOSInstallGuideModal';
@@ -279,6 +280,7 @@ function FinanceApp() {
   const [isImportModalOpen, setIsImportModalOpen] = useState(false);
   const [isBankAccountsModalOpen, setIsBankAccountsModalOpen] = useState(false);
   const [isSubscriptionModalOpen, setIsSubscriptionModalOpen] = useState(false);
+  const [isWhatsAppModalOpen, setIsWhatsAppModalOpen] = useState(false);
 
   // Filtro de categoria ativado pelo clique no card de Distribuição de Despesas
   const [selectedCategoryFilter, setSelectedCategoryFilter] = useState<string>('all');
@@ -1435,6 +1437,7 @@ function FinanceApp() {
         connectedBanksCount={bankConnections.length}
         onOpenImportStatement={handleOpenImportStatementModal}
         onOpenSubscription={() => setIsSubscriptionModalOpen(true)}
+        onOpenWhatsApp={() => setIsWhatsAppModalOpen(true)}
         effectivePlan={currentEffectivePlan}
         subscriptionStatus={userSubscription.status}
         firebaseStatus={firebaseStatus}
@@ -1756,6 +1759,14 @@ function FinanceApp() {
         onRequestRefund={handleRequestRefund}
         onDeleteAccount={handleDeleteAccount}
         onOpenLandingPlans={() => navigatePublic('assinatura')}
+      />
+
+      <WhatsAppModal
+        isOpen={isWhatsAppModalOpen}
+        onClose={() => setIsWhatsAppModalOpen(false)}
+        effectivePlan={currentEffectivePlan}
+        onOpenPlans={() => navigatePublic('assinatura')}
+        showToast={showToast}
       />
 
       {/* PWA Update Notification Toast */}

@@ -39,6 +39,7 @@ export interface Transaction {
   installmentCurrent?: number;
   installmentTotal?: number;
   notes?: string;
+  source?: 'app' | 'whatsapp';
   createdAt: number;
 }
 

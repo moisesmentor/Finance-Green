@@ -155,5 +155,28 @@ service cloud.firestore {
       allow read: if isOwner(userId);
       allow write: if hasProAccess(userId);
     }
+
+    // -------------------------------------------------------------------------
+    // COLEÇÕES EXCLUSIVAS DO SERVIDOR — INTEGRAÇÃO WHATSAPP (ADMIN SDK APENAS)
+    // O cliente (navegador/app) nunca lê nem escreve diretamente nestas coleções
+    // -------------------------------------------------------------------------
+    match /whatsapp_links/{docId} {
+      allow read, write: if false;
+    }
+    match /whatsapp_user_links/{docId} {
+      allow read, write: if false;
+    }
+    match /whatsapp_pending_codes/{docId} {
+      allow read, write: if false;
+    }
+    match /whatsapp_pending_actions/{docId} {
+      allow read, write: if false;
+    }
+    match /whatsapp_processed_messages/{docId} {
+      allow read, write: if false;
+    }
+    match /whatsapp_rate_limits/{docId} {
+      allow read, write: if false;
+    }
   }
 }

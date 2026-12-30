@@ -214,7 +214,14 @@ export const LegalPages: React.FC<LegalPagesProps> = ({
             </section>
 
             <section className="space-y-2">
-              <h2 className="text-lg font-bold text-slate-900 dark:text-white">4. Direitos do Titular (Art. 18 da LGPD)</h2>
+              <h2 className="text-lg font-bold text-slate-900 dark:text-white">4. Integração Opcional com WhatsApp (Plano Pro)</h2>
+              <p>
+                Caso você opte por vincular seu número de WhatsApp mediante consentimento expresso, armazenamos apenas o seu número de telefone (associado exclusivamente ao seu <code>UID</code>) e a data do vínculo. As mensagens de texto enviadas ao assistente são encaminhadas pela API oficial do WhatsApp (Meta) aos nossos servidores e processadas por modelo de inteligência artificial (Google Gemini) <strong>unicamente</strong> para extrair os dados do lançamento financeiro (tipo, valor, descrição, categoria, data e forma de pagamento). Não armazenamos o histórico bruto das suas conversas além da prévia temporária necessária até a confirmação (que expira automaticamente em 30 minutos). Você pode desvincular seu número a qualquer momento pelo aplicativo ou enviando <code>"desvincular"</code> no próprio WhatsApp, encerrando imediatamente o vínculo e o processamento.
+              </p>
+            </section>
+
+            <section className="space-y-2">
+              <h2 className="text-lg font-bold text-slate-900 dark:text-white">5. Direitos do Titular (Art. 18 da LGPD)</h2>
               <p>
                 Você pode, a qualquer momento: visualizar, corrigir, exportar integralmente seus dados em formato estruturado (JSON) ou excluir todas as suas transações e sua conta diretamente pela plataforma.
               </p>

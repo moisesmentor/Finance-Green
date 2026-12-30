@@ -63,7 +63,8 @@ export type AppFeatureKey =
   // Recursos Pro (pro)
   | 'emergency_fund_and_goals'
   | 'patrimony_and_investments'
-  | 'annual_report';
+  | 'annual_report'
+  | 'whatsapp_assistant';
 
 // TABELA ÚNICA DE PERMISSÕES: mapeia cada recurso ao nível mínimo necessário
 export const FEATURE_MIN_PLAN: Record<
@@ -133,6 +134,11 @@ export const FEATURE_MIN_PLAN: Record<
     minPlan: 'pro',
     label: 'Relatório de Visão Anual',
     description: 'Balanço consolidado mês a mês do ano inteiro e taxa de poupança acumulada',
+  },
+  whatsapp_assistant: {
+    minPlan: 'pro',
+    label: 'Assistente no WhatsApp',
+    description: 'Registre despesas e receitas enviando mensagens de texto no WhatsApp',
   },
 };
 
